@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "6UVHBeo9qcg=",
+  "success": true,
+  "projectFilePath": "D:\\Ajay\\angular-dotnet8\\backend\\Models\\Models.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\dev56\\.nuget\\packages\\microsoft.extensions.configuration\\10.0.2\\microsoft.extensions.configuration.10.0.2.nupkg.sha512",
+    "C:\\Users\\dev56\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\10.0.2\\microsoft.extensions.configuration.abstractions.10.0.2.nupkg.sha512",
+    "C:\\Users\\dev56\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.2\\microsoft.extensions.primitives.10.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}

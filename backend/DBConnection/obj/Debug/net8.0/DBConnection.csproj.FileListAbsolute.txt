@@ -1,0 +1,17 @@
+D:\Ajay\Web_API\DBConnection\bin\Debug\net8.0\DBConnection.deps.json
+D:\Ajay\Web_API\DBConnection\bin\Debug\net8.0\DBConnection.dll
+D:\Ajay\Web_API\DBConnection\bin\Debug\net8.0\DBConnection.pdb
+D:\Ajay\Web_API\DBConnection\bin\Debug\net8.0\Models.dll
+D:\Ajay\Web_API\DBConnection\bin\Debug\net8.0\Models.pdb
+D:\Ajay\Web_API\DBConnection\obj\Debug\net8.0\DBConnection.csproj.AssemblyReference.cache
+D:\Ajay\Web_API\DBConnection\obj\Debug\net8.0\DBConnection.GeneratedMSBuildEditorConfig.editorconfig
+D:\Ajay\Web_API\DBConnection\obj\Debug\net8.0\DBConnection.AssemblyInfoInputs.cache
+D:\Ajay\Web_API\DBConnection\obj\Debug\net8.0\DBConnection.AssemblyInfo.cs
+D:\Ajay\Web_API\DBConnection\obj\Debug\net8.0\DBConnection.csproj.CoreCompileInputs.cache
+D:\Ajay\Web_API\DBConnection\obj\Debug\net8.0\DBConnec.FBAAF910.Up2Date
+D:\Ajay\Web_API\DBConnection\obj\Debug\net8.0\DBConnection.dll
+D:\Ajay\Web_API\DBConnection\obj\Debug\net8.0\refint\DBConnection.dll
+D:\Ajay\Web_API\DBConnection\obj\Debug\net8.0\DBConnection.pdb
+D:\Ajay\Web_API\DBConnection\obj\Debug\net8.0\ref\DBConnection.dll
+D:\Ajay\Web_API\DBConnection\bin\Debug\net8.0\DBConnection.runtimeconfig.json
+D:\Ajay\Web_API\DBConnection\obj\Debug\net8.0\DBConnection.genruntimeconfig.cache
