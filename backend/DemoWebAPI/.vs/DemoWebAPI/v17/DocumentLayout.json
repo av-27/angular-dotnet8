@@ -3,30 +3,26 @@
   "WorkspaceRootPath": "D:\\Ajay\\angular-dotnet8\\backend\\DemoWebAPI\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{136BB5C9-5F59-469F-AA7B-631699CC9731}|DemoWebAPI.csproj|d:\\ajay\\angular-dotnet8\\backend\\demowebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{136BB5C9-5F59-469F-AA7B-631699CC9731}|DemoWebAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5E486676-2CA0-4982-8B6F-84E7E8385CCB}|..\\Repository\\Repository.csproj|d:\\ajay\\angular-dotnet8\\backend\\repository\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F0BE4AC-A5DD-427B-9A1B-2E3954B73E68}|..\\Services\\Services.csproj|d:\\ajay\\angular-dotnet8\\backend\\services\\dtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F31D5A9-EC79-4B14-B177-88B89E30E32A}|..\\Models\\Models.csproj|d:\\ajay\\angular-dotnet8\\backend\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F0BE4AC-A5DD-427B-9A1B-2E3954B73E68}|..\\Services\\Services.csproj|d:\\ajay\\angular-dotnet8\\backend\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{136BB5C9-5F59-469F-AA7B-631699CC9731}|DemoWebAPI.csproj|d:\\ajay\\angular-dotnet8\\backend\\demowebapi\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{136BB5C9-5F59-469F-AA7B-631699CC9731}|DemoWebAPI.csproj|solutionrelative:controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5F0BE4AC-A5DD-427B-9A1B-2E3954B73E68}|..\\Services\\Services.csproj|d:\\ajay\\angular-dotnet8\\backend\\services\\dtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E2E4D71B-EB03-4339-BAF6-ADBAA47631A8}|..\\Interfaces\\Interfaces.csproj|d:\\ajay\\angular-dotnet8\\backend\\interfaces\\repository\\ientityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5F0BE4AC-A5DD-427B-9A1B-2E3954B73E68}|..\\Services\\Services.csproj|d:\\ajay\\angular-dotnet8\\backend\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Ajay\\Web_API\\Interfaces\\Interfaces.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Ajay\\Web_API\\Services\\EmployeeService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Ajay\\Web_API\\Interfaces\\IEmployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Ajay\\Web_API\\Repository\\EmployeeRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E2E4D71B-EB03-4339-BAF6-ADBAA47631A8}|..\\Interfaces\\Interfaces.csproj|d:\\ajay\\angular-dotnet8\\backend\\interfaces\\service\\ientityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -36,7 +32,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 17,
+          "SelectedChildIndex": 16,
           "Children": [
             {
               "$type": "Bookmark",
@@ -97,15 +93,53 @@
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\Ajay\\angular-dotnet8\\backend\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "..\\Models\\Employee.cs",
+              "ToolTip": "D:\\Ajay\\angular-dotnet8\\backend\\Models\\Employee.cs",
+              "RelativeToolTip": "..\\Models\\Employee.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T05:37:47.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "EmployeeDto.cs",
               "DocumentMoniker": "D:\\Ajay\\angular-dotnet8\\backend\\Services\\DTOs\\EmployeeDto.cs",
               "RelativeDocumentMoniker": "..\\Services\\DTOs\\EmployeeDto.cs",
               "ToolTip": "D:\\Ajay\\angular-dotnet8\\backend\\Services\\DTOs\\EmployeeDto.cs",
               "RelativeToolTip": "..\\Services\\DTOs\\EmployeeDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-28T06:28:06.952Z",
+              "WhenOpened": "2026-01-28T13:26:16.77Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "D:\\Ajay\\angular-dotnet8\\backend\\Repository\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "..\\Repository\\EmployeeRepository.cs",
+              "ToolTip": "D:\\Ajay\\angular-dotnet8\\backend\\Repository\\EmployeeRepository.cs",
+              "RelativeToolTip": "..\\Repository\\EmployeeRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:50:36.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IEntityRepository.cs",
+              "DocumentMoniker": "D:\\Ajay\\angular-dotnet8\\backend\\Interfaces\\Repository\\IEntityRepository.cs",
+              "RelativeDocumentMoniker": "..\\Interfaces\\Repository\\IEntityRepository.cs",
+              "ToolTip": "D:\\Ajay\\angular-dotnet8\\backend\\Interfaces\\Repository\\IEntityRepository.cs",
+              "RelativeToolTip": "..\\Interfaces\\Repository\\IEntityRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:50:18.898Z"
             },
             {
               "$type": "Document",
@@ -115,84 +149,35 @@
               "RelativeDocumentMoniker": "..\\Services\\EmployeeService.cs",
               "ToolTip": "D:\\Ajay\\angular-dotnet8\\backend\\Services\\EmployeeService.cs",
               "RelativeToolTip": "..\\Services\\EmployeeService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-28T06:28:04.961Z",
+              "WhenOpened": "2026-01-28T12:49:42.394Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 6,
+              "Title": "IEntityService.cs",
+              "DocumentMoniker": "D:\\Ajay\\angular-dotnet8\\backend\\Interfaces\\Service\\IEntityService.cs",
+              "RelativeDocumentMoniker": "..\\Interfaces\\Service\\IEntityService.cs",
+              "ToolTip": "D:\\Ajay\\angular-dotnet8\\backend\\Interfaces\\Service\\IEntityService.cs",
+              "RelativeToolTip": "..\\Interfaces\\Service\\IEntityService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:49:09.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "EmployeeController.cs",
               "DocumentMoniker": "D:\\Ajay\\angular-dotnet8\\backend\\DemoWebAPI\\Controllers\\EmployeeController.cs",
               "RelativeDocumentMoniker": "Controllers\\EmployeeController.cs",
               "ToolTip": "D:\\Ajay\\angular-dotnet8\\backend\\DemoWebAPI\\Controllers\\EmployeeController.cs",
               "RelativeToolTip": "Controllers\\EmployeeController.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBIAAAAIAAAAAAAAAA==",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwFEAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-27T10:48:44.892Z",
+              "WhenOpened": "2026-01-28T12:48:04.986Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Ajay\\angular-dotnet8\\backend\\DemoWebAPI\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "D:\\Ajay\\angular-dotnet8\\backend\\DemoWebAPI\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAIwCQAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-27T10:48:31.085Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Interfaces.csproj",
-              "DocumentMoniker": "D:\\Ajay\\Web_API\\Interfaces\\Interfaces.csproj",
-              "RelativeDocumentMoniker": "..\\..\\..\\Web_API\\Interfaces\\Interfaces.csproj",
-              "ToolTip": "D:\\Ajay\\Web_API\\Interfaces\\Interfaces.csproj",
-              "RelativeToolTip": "..\\..\\..\\Web_API\\Interfaces\\Interfaces.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-01-27T10:48:30.342Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "EmployeeService.cs",
-              "DocumentMoniker": "D:\\Ajay\\Web_API\\Services\\EmployeeService.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\Web_API\\Services\\EmployeeService.cs",
-              "ToolTip": "D:\\Ajay\\Web_API\\Services\\EmployeeService.cs",
-              "RelativeToolTip": "..\\..\\..\\Web_API\\Services\\EmployeeService.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAA1wCQAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-27T10:48:07.629Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "IEmployee.cs",
-              "DocumentMoniker": "D:\\Ajay\\Web_API\\Interfaces\\IEmployee.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\Web_API\\Interfaces\\IEmployee.cs",
-              "ToolTip": "D:\\Ajay\\Web_API\\Interfaces\\IEmployee.cs",
-              "RelativeToolTip": "..\\..\\..\\Web_API\\Interfaces\\IEmployee.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-27T10:47:30.669Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "EmployeeRepository.cs",
-              "DocumentMoniker": "D:\\Ajay\\Web_API\\Repository\\EmployeeRepository.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\Web_API\\Repository\\EmployeeRepository.cs",
-              "ToolTip": "D:\\Ajay\\Web_API\\Repository\\EmployeeRepository.cs",
-              "RelativeToolTip": "..\\..\\..\\Web_API\\Repository\\EmployeeRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-27T10:47:29.46Z"
             }
           ]
         },
